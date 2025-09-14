@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>WA Panel Ptero Style</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <aside class="sidebar">
+    <h2>WA Panel</h2>
+    <ul>
+      <li class="active" data-tab="fileTab">File / Upload</li>
+      <li data-tab="terminalTab">Terminal</li>
+    </ul>
+  </aside>
+  <main class="main-content">
+    <div id="fileTab" class="tab active">
+      <h3>File Manager</h3>
+      <input type="file" id="fileInput">
+      <button id="uploadBtn">Upload File</button>
+      <select id="botList"></select>
+      <button id="startBtn">Start</button>
+      <button id="stopBtn">Stop</button>
+      <button id="restartBtn">Restart</button>
+      <div id="fileList"></div>
+    </div>
+    <div id="terminalTab" class="tab">
+      <h3>Terminal</h3>
+      <div id="terminal"></div>
+      <input id="cmd" placeholder="Ketik perintah...">
+    </div>
+  </main>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
