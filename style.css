@@ -1,0 +1,12 @@
+body { margin:0; font-family: monospace; background:#1b1b1b; color:#fff; }
+.container { display:flex; height:100vh; }
+.sidebar { width:220px; background:#222; padding:10px; }
+.sidebar h2 { text-align:center; }
+.sidebar ul { list-style:none; padding:0; }
+.sidebar ul li { padding:10px; margin:5px 0; cursor:pointer; border-radius:5px; }
+.sidebar ul li.active, .sidebar ul li:hover { background:#0f0; color:#000; }
+.main-content { flex:1; padding:10px; overflow:auto; }
+.tab { display:none; }
+.tab.active { display:block; }
+#terminal { background:#000; color:#0f0; height:400px; overflow:auto; padding:5px; }
+input, select, button { margin:5px 0; padding:5px; font-family: monospace; }
